@@ -1,0 +1,11 @@
+# Ambientes virtuais
+.venv
+
+# Senhas seguras
+.env
+
+# cache do py
+*.pcy
+
+# data base
+*.db
