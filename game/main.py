@@ -42,3 +42,6 @@ print(j1.usuario1())
 print(j1.usuario2())
 print(j1.usuario3())
 print(j1)
+
+# Definir como será contruido a classe de escolher personagem e etc...
+# Definir personagens e etc....
