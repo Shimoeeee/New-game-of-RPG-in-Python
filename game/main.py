@@ -15,8 +15,8 @@ class Usuarios:
 
     def usuario1(self):     # Versão aprovada
         self.nome = input("Nome: ")
-        self.name = {"Nome Usuario 1": self.nome}
-        self.database.append(self.name)
+        self.name = {"Nome Usuario 1": self.nome}  # Adiciona o nome digitado pelo o usuário para o name que é != de self.nome, que será adicionado ao ponto de data base
+        self.database.append(self.name)  # Adiciona ao ponto de data base
         return "Enviado!"
         
 
