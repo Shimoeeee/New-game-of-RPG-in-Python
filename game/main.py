@@ -10,7 +10,7 @@ class Usuarios:
     Será feito no arquivo tabela.py: game/database/tabela.py e será redirecionado para o arquivo .db
     """
 
-    def __init__(self):     # Cadastro de jogador bem feito
+    def __init__(self):     # Toda vez que a classe for iniciada, inicia a base de dados e outras ações.
         self.database = []  # Recebera o nome de cada jogador, será preenchido depois com dicionarios
 
     def usuario1(self):     # Versão aprovada
@@ -35,7 +35,9 @@ class Usuarios:
 
 
     def __str__(self):
-        return f"Data base: {self.database}"
+        return f"Data base: {self.database}" # Retorna a lista, database, com todas as informações inicializadas.
+
+# Mudar a configuração de toda vez que a lista for chamada, ela passe um valor que não aparece dicionarios e etc....
 
 j1 = Usuarios()
 print(j1.usuario1())
